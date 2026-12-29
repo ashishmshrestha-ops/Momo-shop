@@ -1,4 +1,4 @@
-Momo = 120
+Momo = 170
 Tea = 60
 Chowmien = 150
 
